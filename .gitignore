@@ -19,6 +19,7 @@ logs/
 
 # ドキュメント。
 docs/
+z_curriculum/
 
 # Python
 __pycache__/

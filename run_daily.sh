@@ -3,6 +3,7 @@ set -eu
 
 ROOT=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
 DOCKER="/Applications/Docker.app/Contents/Resources/bin/docker"
+export PATH="/Applications/Docker.app/Contents/Resources/bin:$PATH"
 LOG_FILE="$ROOT/logs/dap2-generator.log"
 
 cd "$ROOT"
