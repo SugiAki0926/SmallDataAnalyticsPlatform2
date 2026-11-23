@@ -33,6 +33,14 @@ models:
       +schema: mart
       +materialized: table
       +dbt-osmosis: "{model}.yml"
+      mart_product_sales:
+        +tags: ["reporting"]
+      mart_customer_sales:
+        +tags: ["reporting"]
+      mart_sales_by_reporting_group:
+        +tags: ["reporting"]
+    lab:
+      +tags: ["experiment"]
 seeds:
   dap2:
     +schema: seeds

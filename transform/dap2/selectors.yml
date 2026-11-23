@@ -1,0 +1,21 @@
+selectors:
+  - name: mart_and_fact
+    description: fact と mart。lab は除外。
+    definition:
+      union:
+        - method: path
+          value: models/fact
+        - method: path
+          value: models/mart
+        - exclude:
+            - method: path
+              value: models/lab
+  - name: models_without_lab
+    description: models 配下から lab を除外。
+    definition:
+      union:
+        - method: path
+          value: models
+        - exclude:
+            - method: path
+              value: models/lab
